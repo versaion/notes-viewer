@@ -1,5 +1,7 @@
 {
-  "version": "v1",
-  "engine": "8a7a457",
-  "released": "2026-10-26"
+  "version": "1.1.0",
+  "major": 1,
+  "engine": "fcaf127",
+  "released": "2026-12-07",
+  "frozen": false
 }
