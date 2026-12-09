@@ -1,9 +1,13 @@
 {
-  "newest": 1,
+  "newest": 2,
   "boot": true,
   "majors": {
     "1": {
       "version": "1.2.0",
+      "frozen": true
+    },
+    "2": {
+      "version": "2.0.0",
       "frozen": false
     }
   }
